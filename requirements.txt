@@ -14,7 +14,7 @@ google-genai==3.6.1
 requests==2.34.2
 # V2.2.0 — QR Code Pix (BR Code) gerado localmente no rodapé (doações), config via secrets/.env.
 # V2.3.0 — Fallback de IA via Groq (open-weight) + seletor de provedor (Automático/Gemini/Groq) + modelo próprio (OpenAI-compatível/Gemini custom, chave só na sessão).
-qrcode==8.2
+qrcode==8.3.1
 # V2.7 — exportação de relatório em PDF (fpdf2, fontes DejaVu embutidas em assets/pdf).
 fpdf2==2.9.0
 # V2.9.0 — perfil do usuário (avatar redimensionado via Pillow na UI).
